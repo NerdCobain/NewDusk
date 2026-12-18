@@ -1,0 +1,13 @@
+{
+  "id": "duskworld",
+  "title": "Duskworld",
+  "description": "A dark fantasy RPG about a world in decline",
+  "version": "0.1",
+  "authors": [{ "name": "C4U" }],
+  "compatibility": { "minimum": "12", "verified": "12.343" },
+  "esmodules": ["Duskworld.js"],
+  "packs": [],
+  "languages": [],
+  "grid": { "distance": 2, "units": "m" },
+  "initiative": "1d6"
+}
